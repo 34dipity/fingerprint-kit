@@ -5,7 +5,7 @@ Experimental fingerprint enrollment and verification in Rust.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/fingerprint-kit.git
+git clone https://github.com/34dipity/fingerprint-kit.git
 cd fingerprint-kit
 cargo build --locked --release
 ```

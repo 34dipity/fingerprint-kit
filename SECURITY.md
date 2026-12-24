@@ -2,9 +2,8 @@
 
 ## Reporting a vulnerability
 
-Do not report suspected vulnerabilities in a public issue. Use
-[GitHub private vulnerability reporting](https://github.com/P4suta/fingerprint-kit/security/advisories/new)
-so the report and any sensitive reproduction details remain private.
+Do not report suspected vulnerabilities in a public issue.
+Use [GitHub private vulnerability reporting](https://github.com/34dipity/fingerprint-kit/security/advisories/new) so the report and any sensitive reproduction details remain private.
 
 ## Security model
 
