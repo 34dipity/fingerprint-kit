@@ -5,7 +5,6 @@ Participation in this project is governed by the
 Be respectful, constructive, and considerate in issues, pull requests, reviews, and other project
 spaces.
 
-Report abusive, harassing, or otherwise unacceptable behavior privately through
-[GitHub private reporting](https://github.com/P4suta/fingerprint-kit/security/advisories/new). Do not
-open a public issue containing personal or sensitive details. Reports will be reviewed promptly and
-handled with respect for the privacy and safety of everyone involved.
+Report abusive, harassing, or otherwise unacceptable behavior privately through [GitHub private reporting](https://github.com/34dipity/fingerprint-kit/security/advisories/new).
+Do not open a public issue containing personal or sensitive details.
+Reports will be reviewed promptly and handled with respect for the privacy and safety of everyone involved.

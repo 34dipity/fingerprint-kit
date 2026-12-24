@@ -7,7 +7,7 @@ Open an issue before substantial design or scope changes.
 ## Security and biometric data
 
 - Never submit real fingerprint captures, biometric templates, credentials, or identifying test fixtures.
-- Report suspected vulnerabilities through [private vulnerability reporting](https://github.com/P4suta/fingerprint-kit/security/advisories/new), not a public issue.
+- Report suspected vulnerabilities through [private vulnerability reporting](https://github.com/34dipity/fingerprint-kit/security/advisories/new), not a public issue.
 - Preserve the redaction and bounded-input guarantees described in [SECURITY.md](SECURITY.md).
 
 ## Development checks

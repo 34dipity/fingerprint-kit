@@ -13,7 +13,7 @@ rust-version = "1.97"
 publish = false
 license = "MIT OR Apache-2.0"
 description = "Hardware-free experimental fingerprint pipeline"
-repository = "https://github.com/P4suta/fingerprint-kit"
+repository = "https://github.com/34dipity/fingerprint-kit"
 
 [dependencies]
 base64 = "0.23.0"
