@@ -1,7 +1,7 @@
 name = "fingerprint-kit"
 summary = "Experimental fingerprint enrollment and verification in Rust"
 install = """
-git clone https://github.com/P4suta/fingerprint-kit.git
+git clone https://github.com/34dipity/fingerprint-kit.git
 cd fingerprint-kit
 cargo build --locked --release
 """
@@ -14,4 +14,4 @@ license = "MIT OR Apache-2.0"
 
 [[consent]]
 contributor = "Yasunobu"
-evidence = "https://github.com/P4suta/fingerprint-kit/commit/39a8ecaed5c6f9e891f264ed26f40c410c383d67"
+evidence = "https://github.com/34dipity/fingerprint-kit/commit/39a8ecaed5c6f9e891f264ed26f40c410c383d67"
